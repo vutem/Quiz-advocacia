@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a2266">
+<title>Posso ter isenção ou redução do Imposto de Renda? — Rendimentos de 2026</title>
+
+<!--
+  CONFIGURAÇÃO
+  1. Preencha o objeto CONFIG no início do <script> (nome, OAB, monograma, WhatsApp, aviso de privacidade).
+  2. WhatsApp: apenas DDD + número, só dígitos, sem o 55 (ex.: 11987654321).
+  PRIVACIDADE: esta página não grava, envia nem rastreia respostas. Não há cookies,
+  armazenamento local, analytics ou pixels.
+-->
+<style>
+  :root{
+    --ink:#0b1a30; --navy:#12284a; --navy-2:#1d3a66;
+    --ivory:#f7f4ee; --paper:#ffffff; --sand:#ece6da;
+    --gold:#b89a5e; --gold-soft:#d9c69c;
+    --green:#0d6b43; --green-dark:#08513a; --green-soft:#eef5f0;
+    --text:#1b2232; --muted:#4a5266; --line:#ddd6c8;
+    --serif:"Cormorant Garamond","Playfair Display","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{font-size:20px}
+  body{margin:0;background:var(--ivory);color:var(--text);font-family:var(--sans);line-height:1.65;
+    -webkit-font-smoothing:antialiased}
+  a{color:var(--navy-2);font-weight:600;text-underline-offset:3px}
+
+  /* Cabeçalho */
+  .brandbar{background:var(--ink);color:#fff;position:relative}
+  .brandbar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent)}
+  .brandbar-in{max-width:720px;margin:0 auto;padding:20px 20px;display:flex;align-items:center;gap:16px}
+  .mono{flex:0 0 52px;width:52px;height:52px;border:1px solid var(--gold);border-radius:50%;position:relative;
+    display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.15rem;
+    color:var(--gold-soft);letter-spacing:.04em}
+  .mono::before{content:"";position:absolute;inset:3px;border:1px solid rgba(184,154,94,.35);border-radius:50%}
+  .brand-name{font-family:var(--serif);font-size:1.05rem;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;line-height:1.3}
+  .brand-oab{font-size:.72rem;color:var(--gold-soft);letter-spacing:.2em;text-transform:uppercase;margin-top:4px}
+
+  .wrap{max-width:720px;margin:0 auto;padding:28px 16px 48px}
+  header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+  .eyebrow{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .ano{display:inline-flex;align-items:baseline;gap:8px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;padding:6px 0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+  .ano strong{font-family:var(--serif);font-size:1.5rem;color:var(--ink);letter-spacing:.02em;font-weight:600;line-height:1}
+
+  /* Progresso */
+  .progress{margin:0 0 20px}
+  .progress-label{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;font-weight:600}
+  .bar{height:2px;background:var(--sand)}
+  .bar span{display:block;height:100%;background:var(--green);transition:width .4s ease}
+
+  /* Cartão */
+  .card{background:var(--paper);border:1px solid var(--line);padding:34px 24px;position:relative;
+    box-shadow:0 1px 2px rgba(11,26,48,.04),0 18px 40px -18px rgba(11,26,48,.18)}
+  .card::before{content:"";position:absolute;top:10px;left:10px;right:10px;bottom:10px;
+    border:1px solid rgba(184,154,94,.28);pointer-events:none}
+  .card > *{position:relative}
+  h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;margin:0 0 18px;letter-spacing:.005em}
+  h1{font-size:2.1rem;line-height:1.15}
+  h2{font-size:1.6rem;line-height:1.25}
+  h3{font-size:1.3rem;line-height:1.3;margin-bottom:10px}
+  h1:focus,h2:focus{outline:none}
+  p{margin:0 0 16px}
+  .kicker{display:flex;align-items:center;gap:12px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--green);font-weight:700;margin-bottom:16px}
+  .kicker::after{content:"";flex:0 0 48px;height:1px;background:var(--gold)}
+  .lead{font-size:1.05rem;color:var(--muted)}
+  .ornament{display:flex;align-items:center;gap:14px;margin:26px 0;color:var(--gold)}
+  .ornament::before,.ornament::after{content:"";flex:1;height:1px;background:var(--line)}
+  .steps{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:14px}
+  .steps li{display:flex;gap:16px;align-items:baseline;font-size:.98rem}
+  .steps .n{flex:0 0 34px;font-family:var(--serif);font-size:1.25rem;color:var(--gold);font-weight:600;
+    border-bottom:1px solid var(--line);text-align:center}
+  .micro{font-size:.88rem;color:var(--muted);display:flex;gap:10px;align-items:flex-start;margin-top:18px}
+  .help{background:var(--ivory);border-left:2px solid var(--gold);padding:14px 16px;font-size:.95rem;margin-bottom:20px}
+  .hint{font-size:.9rem;color:var(--muted);margin:-8px 0 16px}
+
+  /* Opções */
+  .options{display:flex;flex-direction:column;gap:12px;margin:0 0 24px;padding:0;border:0}
+  .options legend{position:absolute;left:-9999px}
+  .opt{display:flex;align-items:center;gap:16px;min-height:62px;padding:14px 18px;
+    border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:1rem;
+    transition:border-color .15s,background .15s,box-shadow .15s}
+  .opt:hover{border-color:var(--navy-2);box-shadow:0 4px 14px -8px rgba(11,26,48,.35)}
+  .opt input{width:26px;height:26px;flex:0 0 26px;accent-color:var(--green);margin:0}
+  .opt:has(input:checked){border-color:var(--green);background:var(--green-soft);box-shadow:inset 3px 0 0 var(--green)}
+  .opt:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+
+  /* Botões */
+  .btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:62px;
+    padding:14px 20px;font-size:1.02rem;font-weight:600;cursor:pointer;letter-spacing:.03em;
+    text-decoration:none;border:1px solid transparent;border-radius:2px;font-family:var(--sans);text-align:center;
+    transition:background .2s,color .2s,border-color .2s}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .btn .arrow{font-family:var(--serif);font-size:1.3rem;line-height:1;transition:transform .2s}
+  .btn:hover .arrow{transform:translateX(4px)}
+  .btn-primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .btn-primary:hover{background:var(--navy-2)}
+  .btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .btn-secondary:hover{background:var(--ivory)}
+  .btn-wa{background:var(--green);color:#fff;font-size:1.06rem;min-height:66px;border-color:var(--green)}
+  .btn-wa:hover{background:var(--green-dark)}
+  .btn-wa svg{flex:0 0 28px;width:28px;height:28px}
+  .btn[disabled]{opacity:.4;cursor:not-allowed}
+  .actions{display:flex;flex-direction:column;gap:12px}
+  .back{background:none;border:0;color:var(--navy-2);font-size:.95rem;font-weight:600;padding:12px 4px;
+    cursor:pointer;font-family:var(--sans);min-height:48px;letter-spacing:.04em;text-decoration:underline;text-underline-offset:4px}
+  .back:focus-visible{outline:3px solid var(--gold)}
+
+  /* Consentimento */
+  .optin{border-top:1px solid var(--line);padding-top:24px;margin-top:28px}
+  .optin h3{font-size:1.15rem}
+  .privacy{font-size:.88rem;color:var(--muted);border-left:2px solid var(--gold);padding:4px 0 4px 14px;margin-bottom:18px}
+  .check{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--ink);
+    background:var(--paper);cursor:pointer;margin-bottom:16px;font-weight:600}
+  .check input{width:26px;height:26px;flex:0 0 26px;margin-top:3px;accent-color:var(--green)}
+
+  /* Resultado */
+  .block{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:0 14px}
+  .block:first-of-type{border-top:0;padding-top:6px}
+  .num{font-family:var(--serif);font-size:1.6rem;color:var(--gold);line-height:1.2;font-weight:600}
+  .block p:last-child{margin-bottom:0}
+  .tag{display:block;font-size:.7rem;font-weight:700;color:var(--green);letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px}
+  .aviso{background:var(--ivory);border-left:2px solid var(--gold);padding:14px 16px;margin-bottom:12px;font-size:.96rem}
+  .final{font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:4px;font-style:italic}
+  .cta{margin-top:28px;padding:30px 22px;background:var(--ink);color:#fff;position:relative}
+  .cta::before{content:"";position:absolute;inset:8px;border:1px solid rgba(184,154,94,.45);pointer-events:none}
+  .cta > *{position:relative}
+  .cta .kicker{color:var(--gold-soft);justify-content:center}
+  .cta .kicker::before{content:"";flex:0 0 32px;height:1px;background:var(--gold)}
+  .cta .kicker::after{flex:0 0 32px}
+  .cta p{font-family:var(--serif);font-weight:500;color:#fff;font-size:1.35rem;line-height:1.35;text-align:center;margin-bottom:22px}
+  .link-inline{display:inline-block;padding:6px 0}
+  .field-label{display:block;font-weight:600;margin-bottom:8px}
+  .field{width:100%;min-height:62px;padding:14px 16px;font-size:1.05rem;font-family:var(--sans);color:var(--text);
+    border:1px solid var(--ink);border-radius:2px;background:#fff;margin-bottom:22px}
+  .field:focus{outline:3px solid var(--gold);outline-offset:2px}
+  .msg-preview{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);padding:14px 16px;margin:0 0 18px;
+    font-size:.88rem;line-height:1.55;color:#e8edf5;white-space:pre-wrap;font-family:var(--sans)}
+  .msg-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:8px;font-weight:600}
+  .cta .msg-note{font-family:var(--sans);font-size:.8rem;font-weight:400;color:#b9c4d6;text-align:center;margin:12px 0 0;line-height:1.5}
+
+  /* Rodapé */
+  footer{background:var(--ink);color:#c3ccdb;font-size:.86rem;text-align:center;position:relative}
+  footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent)}
+  .footer-in{max-width:720px;margin:0 auto;padding:30px 18px 34px}
+  footer .mono{margin:0 auto 14px}
+  footer .office-name{font-family:var(--serif);color:#fff;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  footer .office-oab{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);margin-top:4px}
+  footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;margin:18px 0;
+    padding:14px 0;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12)}
+  footer nav a, footer nav button{font-size:.9rem;padding:10px 4px;min-height:44px;color:#fff;font-weight:500;letter-spacing:.03em}
+  footer nav button{background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-family:inherit}
+  footer .legal{font-size:.78rem;color:#9aa6bb}
+
+  /* ===== Fundo: degradê + esporos ===== */
+  body{background:#07111f;min-height:100vh}
+  .lux-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+    background:
+      radial-gradient(1100px 700px at 8% -10%, rgba(13,107,67,.55), transparent 60%),
+      radial-gradient(900px 600px at 105% 8%, rgba(217,198,156,.28), transparent 55%),
+      radial-gradient(1000px 800px at 50% 115%, rgba(29,58,102,.75), transparent 60%),
+      radial-gradient(700px 500px at 85% 70%, rgba(13,107,67,.25), transparent 60%),
+      linear-gradient(160deg,#081428 0%,#0b1a30 40%,#0a2230 70%,#07111f 100%)}
+  .lux-bg::after{content:"";position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  #spores{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .brandbar,.wrap,footer{position:relative;z-index:1}
+  .brandbar{background:rgba(7,17,31,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  footer{background:rgba(7,17,31,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .eyebrow{color:#d3dae6}
+  .ano{color:#d3dae6;border-color:rgba(217,198,156,.7)}
+  .ano strong{color:#fff}
+  .progress-label{color:#d3dae6}
+  .bar{background:rgba(255,255,255,.14)}
+  .bar span{background:linear-gradient(90deg,var(--green),#2fae74)}
+  .card{background:linear-gradient(180deg,#ffffff 0%,#fcfaf5 100%);border:1px solid rgba(217,198,156,.55);
+    box-shadow:0 30px 80px -30px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.04),0 0 60px -20px rgba(217,198,156,.35)}
+  .btn-primary{background:linear-gradient(135deg,#0b1a30,#1d3a66);border-color:#0b1a30}
+  .btn-primary:hover{background:linear-gradient(135deg,#12284a,#284d82)}
+  .btn-wa{background:linear-gradient(135deg,#0d6b43,#13875a)}
+  .btn-wa:hover{background:linear-gradient(135deg,#08513a,#0d6b43)}
+  .cta{background:linear-gradient(150deg,#0b1a30 0%,#0d2a3a 60%,#0d3b2e 100%)}
+
+  /* ===== Vidro fosco ===== */
+  .card{
+    --ink:#ffffff; --text:#eef2f8; --muted:#c5cfdf; --line:rgba(255,255,255,.14); --paper:transparent;
+    color:var(--text);
+    background:linear-gradient(155deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,.05) 45%,rgba(255,255,255,.08) 100%);
+    -webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%);
+    border:1px solid rgba(255,255,255,.18);border-radius:22px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.25),inset 0 -1px 0 rgba(255,255,255,.05),
+      0 30px 80px -30px rgba(0,0,0,.7),0 0 70px -25px rgba(217,198,156,.35)}
+  .card::before{border-radius:16px;border-color:rgba(217,198,156,.22)}
+  .card a{color:#ecd9a8}
+  .card .kicker{color:#7fdcb0}
+  .card .tag{color:#7fdcb0}
+  .card .num,.card .steps .n{color:#e3cd96}
+  .card .opt{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:14px;color:#fff}
+  .card .opt:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.1);box-shadow:none}
+  .card .opt:has(input:checked){background:rgba(47,174,116,.2);border-color:#3cc487;box-shadow:inset 3px 0 0 #3cc487}
+  .card .help,.card .aviso{background:rgba(255,255,255,.07);border-radius:10px;color:var(--text)}
+  .card .aviso{border:1px solid rgba(217,198,156,.35);border-left:3px solid var(--gold-soft)}
+  .card .check{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.4);border-radius:14px;color:#fff}
+  .card .field{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.35);border-radius:14px;color:#fff}
+  .card .field::placeholder{color:#a9b5c9}
+  .card .btn{border-radius:14px}
+  .card .btn-primary{background:linear-gradient(135deg,#f5ead0,#d9c69c);color:#0b1a30;border-color:transparent;
+    box-shadow:0 10px 30px -12px rgba(217,198,156,.7),inset 0 1px 0 rgba(255,255,255,.6)}
+  .card .btn-primary:hover{background:linear-gradient(135deg,#fff4dc,#e4d3ab)}
+  .card .btn-secondary{color:#fff;border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.04)}
+  .card .btn-secondary:hover{background:rgba(255,255,255,.12)}
+  .card .back{color:#ecd9a8}
+  .card .ornament{color:var(--gold-soft)}
+  .card .cta{background:rgba(7,17,31,.45);border:1px solid rgba(255,255,255,.1);border-radius:16px}
+  .card .cta::before{border-radius:12px}
+  .card .msg-preview{border-radius:10px}
+  .card .optin h3 span{color:var(--muted)!important}
+
+  /* Fundo levemente animado */
+  .lux-bg::before{content:"";position:absolute;inset:-20%;
+    background:
+      radial-gradient(40% 35% at 30% 40%, rgba(13,107,67,.35), transparent 70%),
+      radial-gradient(35% 30% at 70% 60%, rgba(217,198,156,.18), transparent 70%),
+      radial-gradient(30% 30% at 55% 25%, rgba(40,77,130,.4), transparent 70%);
+    animation:deriva 38s ease-in-out infinite alternate;filter:blur(20px)}
+  @keyframes deriva{
+    0%{transform:translate3d(-4%,-2%,0) rotate(0deg) scale(1)}
+    50%{transform:translate3d(3%,4%,0) rotate(8deg) scale(1.08)}
+    100%{transform:translate3d(5%,-3%,0) rotate(-6deg) scale(1.02)}}
+  @media (prefers-reduced-motion:reduce){ .lux-bg::before{animation:none} }
+
+  /* ===== Identidade do escritório ===== */
+  :root{--gold:#c9a35a;--gold-soft:#e8cf94;--gold-metal:linear-gradient(135deg,#f6e3b0 0%,#d4ad62 45%,#a8823f 70%,#e9cd8c 100%)}
+  body{background:#120807}
+  .lux-bg{background:
+      radial-gradient(1100px 700px at 8% -10%, rgba(122,46,36,.6), transparent 60%),
+      radial-gradient(900px 600px at 105% 8%, rgba(214,174,98,.26), transparent 55%),
+      radial-gradient(1000px 800px at 50% 115%, rgba(84,30,24,.85), transparent 60%),
+      radial-gradient(700px 500px at 85% 70%, rgba(170,115,55,.2), transparent 60%),
+      linear-gradient(160deg,#1c0e0c 0%,#2b1411 40%,#210f0d 70%,#120807 100%)}
+  .lux-bg::before{background:
+      radial-gradient(40% 35% at 30% 40%, rgba(130,48,38,.45), transparent 70%),
+      radial-gradient(35% 30% at 70% 60%, rgba(214,174,98,.2), transparent 70%),
+      radial-gradient(30% 30% at 55% 25%, rgba(90,40,30,.5), transparent 70%)}
+  .brandbar{background:rgba(18,8,7,.5)}
+  footer{background:rgba(18,8,7,.68)}
+  .mono{background:radial-gradient(circle at 35% 30%,#3b1c17,#1a0c0a 70%);border-color:#c9a35a;
+    box-shadow:0 0 18px -4px rgba(214,174,98,.45)}
+  .brand-name,footer .office-name{background-image:var(--gold-metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .mono{color:#e8cb86;font-weight:700;font-size:1.25rem;letter-spacing:.02em;text-shadow:0 1px 0 #6b4a1d,0 0 10px rgba(232,203,134,.35)}
+  .mono::before{border-color:rgba(214,174,98,.4)}
+  .brand-oab,footer .office-oab{color:#d8c08a}
+  .ano{border-color:rgba(214,174,98,.75)}
+  .bar span{background:var(--gold-metal)}
+  .card{background:linear-gradient(155deg,rgba(255,232,200,.12) 0%,rgba(255,232,200,.04) 45%,rgba(255,232,200,.08) 100%);
+    border-color:rgba(232,207,148,.22);
+    box-shadow:inset 0 1px 0 rgba(255,240,215,.25),0 30px 80px -30px rgba(0,0,0,.75),0 0 70px -25px rgba(214,174,98,.4)}
+  .card::before{border-color:rgba(214,174,98,.25)}
+  .card .kicker,.card .tag{color:#e8cf94}
+  .card .opt input,.card .check input{accent-color:#c9a35a}
+  .card .opt:has(input:checked){background:rgba(201,163,90,.18);border-color:#d9b46a;box-shadow:inset 3px 0 0 #d9b46a}
+  .card a,.card .back{color:#f0d9a0}
+  .card .btn-primary{background:var(--gold-metal);color:#1a0d0b;box-shadow:0 10px 30px -12px rgba(214,174,98,.75),inset 0 1px 0 rgba(255,255,255,.55)}
+  .card .btn-primary:hover{background:linear-gradient(135deg,#fff0c8,#e0bd75 50%,#bf9850)}
+  .cta{background:linear-gradient(150deg,#1f0e0c 0%,#341613 60%,#2a1310 100%)}
+  .card .cta{background:rgba(20,8,6,.55);border-color:rgba(214,174,98,.22)}
+
+  /* ===== Modo chamativo e simples ===== */
+  header.top{display:none}
+  .card::before{display:none}
+  .card h2,.card h3{font-family:var(--sans);font-weight:800;letter-spacing:-.01em}
+  .card h2{font-size:1.5rem;line-height:1.25}
+  .card .kicker{font-size:.75rem;letter-spacing:.14em}
+  .card .kicker::after{display:none}
+  .card .btn{font-weight:800;font-size:1.1rem;letter-spacing:.02em;min-height:64px}
+  .card .btn-primary{text-transform:uppercase}
+  .card .btn-primary .arrow{font-family:var(--sans)}
+  .hero{text-align:center;margin:-4px 0 24px;padding-bottom:22px;border-bottom:1px solid rgba(214,174,98,.3)}
+  .hero-badge{display:inline-block;background:var(--gold-metal);color:#1a0d0b;font-weight:800;font-size:.8rem;
+    letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+  .card .hero-t{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:2.4rem;line-height:1.02;
+    letter-spacing:-.01em;color:#fff;margin:0 0 14px;text-shadow:0 3px 18px rgba(0,0,0,.45)}
+  .hero-t span{display:block;color:#ffd166;text-shadow:0 2px 0 #8a5a12,0 4px 22px rgba(255,209,102,.35)}
+  .hero-s{font-size:1.1rem;font-weight:600;color:#fff;margin:0}
+  .hero-s b{color:#ffd166}
+
+  /* ===== Tema do anúncio: azul royal + amarelo + verde ===== */
+  :root{--yellow:#ffd400;--lime:#3ddc4a;--gold-metal:linear-gradient(135deg,#3ddc4a,#1fae3a)}
+  body{background:#061538}
+  .lux-bg{background:
+      radial-gradient(1000px 700px at 85% -10%, rgba(40,110,255,.45), transparent 60%),
+      radial-gradient(900px 700px at -10% 110%, rgba(30,90,255,.4), transparent 60%),
+      radial-gradient(700px 500px at 50% 40%, rgba(20,60,170,.35), transparent 70%),
+      linear-gradient(165deg,#0a2266 0%,#0b1d55 45%,#081843 75%,#061538 100%)}
+  .lux-bg::before{background:
+      radial-gradient(40% 35% at 30% 40%, rgba(60,130,255,.3), transparent 70%),
+      radial-gradient(35% 30% at 70% 60%, rgba(255,212,0,.08), transparent 70%),
+      radial-gradient(30% 30% at 55% 25%, rgba(30,80,220,.35), transparent 70%)}
+  /* meio-tom (pontinhos) nos cantos, como no anúncio */
+  body::before,body::after{content:"";position:fixed;width:min(60vw,520px);height:min(60vw,520px);z-index:0;pointer-events:none;
+    background-image:radial-gradient(circle,rgba(70,140,255,.85) 1.6px,transparent 2px);background-size:12px 12px}
+  body::before{top:-40px;left:-40px;-webkit-mask-image:radial-gradient(circle at 0 0,#000 0,transparent 70%);mask-image:radial-gradient(circle at 0 0,#000 0,transparent 70%)}
+  body::after{bottom:-40px;right:-40px;-webkit-mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 70%);mask-image:radial-gradient(circle at 100% 100%,#000 0,transparent 70%)}
+  .brandbar{background:rgba(6,21,56,.55)}
+  footer{background:rgba(6,21,56,.75)}
+  .brandbar::after,footer::before{background:linear-gradient(90deg,transparent,var(--yellow) 20%,var(--yellow) 80%,transparent)}
+  .brand-name,footer .office-name{background:none;color:#fff}
+  .brand-oab,footer .office-oab{color:var(--yellow)}
+  .mono{background:#0a2266;border-color:var(--yellow);color:var(--yellow);text-shadow:none;box-shadow:0 0 16px -4px rgba(255,212,0,.5)}
+  .mono::before{border-color:rgba(255,212,0,.35)}
+  .progress-label{color:#dbe6ff}
+  .bar{background:rgba(255,255,255,.18)}
+  .bar span{background:linear-gradient(90deg,#3ddc4a,#ffd400)}
+  .card{background:linear-gradient(155deg,rgba(120,170,255,.16) 0%,rgba(80,130,255,.07) 50%,rgba(120,170,255,.1) 100%);
+    border:1px solid rgba(140,185,255,.3);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 30px 80px -30px rgba(0,0,20,.75),0 0 70px -25px rgba(60,130,255,.5)}
+  .card .kicker,.card .tag{color:var(--yellow)}
+  .card .num,.card .steps .n{color:var(--yellow)}
+  .card a,.card .back{color:#ffe566}
+  .card .opt input,.card .check input{accent-color:var(--lime)}
+  .card .opt:has(input:checked){background:rgba(61,220,74,.16);border-color:var(--lime);box-shadow:inset 3px 0 0 var(--lime)}
+  .card .aviso{border-color:rgba(255,212,0,.4);border-left-color:var(--yellow)}
+  .card .btn-primary{background:linear-gradient(135deg,#3ddc4a,#1fae3a);color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.25);
+    box-shadow:0 10px 30px -10px rgba(61,220,74,.65),inset 0 1px 0 rgba(255,255,255,.35)}
+  .card .btn-primary:hover{background:linear-gradient(135deg,#52e85e,#25c043)}
+  .hero{border-bottom-color:rgba(140,185,255,.3)}
+  .hero-badge{background:var(--yellow);color:#0a1f5c}
+  .hero-t span{color:var(--yellow);text-shadow:0 3px 0 rgba(0,0,0,.25),0 4px 22px rgba(255,212,0,.3)}
+  .hero-s b{color:var(--yellow)}
+  .cta{background:linear-gradient(150deg,#0a1f5c,#0b2a7a)}
+  .card .cta{background:rgba(6,21,56,.6);border:2px solid var(--lime)}
+  .card .cta .kicker{color:var(--lime)}
+  .cta .kicker::before,.cta .kicker::after{background:var(--lime)}
+  .msg-label{color:var(--yellow)}
+  .card .btn-wa{color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+
+  [hidden]{display:none!important}
+  .options.grupo{margin-bottom:18px}
+  .options .grupo-t{position:static;left:auto;font-weight:800;font-size:1.05rem;color:var(--yellow);margin:6px 0 10px;padding:0}
+  .card .hint{margin:-6px 0 18px;color:#dbe6ff}
+  .card .hero-t{font-size:2.1rem}
+  .card .optin h3{margin-top:18px}
+  .card .field{margin-top:4px}
+
+  @media (max-width:480px){
+    .card .hero-t{font-size:1.5rem}
+    .wrap{padding:22px 10px 36px}
+    .card{padding:30px 18px}
+    .card::before{top:6px;left:6px;right:6px;bottom:6px}
+    h1{font-size:1.85rem} h2{font-size:1.45rem}
+    .block{grid-template-columns:34px 1fr;gap:0 10px}
+    .cta{padding:28px 16px}
+    .eyebrow{letter-spacing:.12em;font-size:.7rem}
+    .btn-wa{font-size:1rem;letter-spacing:0;gap:10px}
+  }
+  @media (min-width:700px){ .card{padding:48px 44px} .card::before{top:12px;left:12px;right:12px;bottom:12px} }
+  @media (prefers-reduced-motion:reduce){ *{transition:none!important} }
+</style>
+</head>
+<body>
+<div class="lux-bg" aria-hidden="true"></div>
+<canvas id="spores" aria-hidden="true"></canvas>
+<div class="brandbar">
+  <div class="brandbar-in">
+    <div class="mono" aria-hidden="true" data-mono></div>
+    <div>
+      <div class="brand-name" id="brand-name"></div>
+      <div class="brand-oab" id="brand-oab"></div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Imposto de Renda · Pessoa Física</span>
+    <span class="ano">Rendimentos de <strong>2026</strong></span>
+  </header>
+  <div id="progress" class="progress" hidden>
+    <div class="progress-label" id="progress-label"></div>
+    <div class="bar" aria-hidden="true"><span id="progress-bar" style="width:0"></span></div>
+  </div>
+  <main id="app" class="card" aria-live="polite"></main>
+</div>
+<footer>
+  <div class="footer-in">
+    <div class="mono" aria-hidden="true" data-mono></div>
+    <div class="office-name" id="office-name"></div>
+    <div class="office-oab" id="office-oab"></div>
+    <nav>
+      <a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda" target="_blank" rel="noopener noreferrer">Consultar regras da Receita Federal</a>
+      <button type="button" id="restart">Refazer quiz</button>
+      <a id="privacy-link" href="#" target="_blank" rel="noopener noreferrer">Aviso de privacidade</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+/* ===== CONFIGURAÇÃO — preencha antes de publicar ===== */
+const CONFIG = {
+  escritorio: "Douglas Nascimento & Associados",
+  subtitulo: "Advocacia · Gravataí/RS",
+  oab: "OAB/RS 125.634",
+  monograma: "DN",
+  whatsapp: "4699082109",                       // só dígitos, sem 55. Ex.: 11987654321
+  linkPrivacidade: "[LINK DO AVISO DE PRIVACIDADE]",
+  avisoPrivacidade: "[AVISO DE PRIVACIDADE]"
+};
+const WA_BASE = "https://wa.me/55" + String(CONFIG.whatsapp).replace(/\D/g, "");
+
+/* ===== Perguntas (texto do cliente) ===== */
+const Q = [
+  { id:"nome", tipo:"texto", t:"Qual é o seu nome?" },
+  { id:"perfil", tipo:"um", t:"Você é aposentado ou pensionista?", o:[
+    "Sou aposentado.", "Sou pensionista por morte.", "Sou aposentado e pensionista.",
+    "Sou militar reformado ou da reserva remunerada.", "Nenhuma das opções."] },
+  { id:"fonte", tipo:"um", t:"Por onde você recebe seu benefício?", o:[
+    "INSS.", "Serviço público municipal.", "Serviço público estadual.", "Serviço público federal.",
+    "Forças Armadas ou carreira militar.", "Previdência privada.", "Outros."] },
+  { id:"valor", tipo:"um", t:"Qual é o valor bruto mensal do seu benefício?", o:[
+    "Até R$ 3.000.", "De R$ 3.001 a R$ 5.000.", "De R$ 5.001 a R$ 7.500.",
+    "De R$ 7.501 a R$ 10.000.", "Acima de R$ 10.000.", "Não sei informar."] },
+  { id:"desconto", tipo:"um", t:"Você possui desconto de Imposto de Renda no seu benefício?", o:[
+    "Sim, todos os meses.", "Atualmente não, mas já tive.", "Pago Imposto de Renda na declaração anual.",
+    "Não.", "Não sei informar."] },
+  { id:"condicoes", tipo:"varios", t:"Você possui ou já teve alguma das condições abaixo?",
+    ajuda:"Você pode selecionar mais de uma opção, mesmo que já tenha realizado tratamento ou esteja sem sintomas.",
+    nenhuma:"Nenhuma das opções.",
+    grupos:[
+      ["❤️ Problemas cardíacos", ["Infarto.", "Insuficiência cardíaca.", "Coração aumentado.", "Arritmia cardíaca grave.",
+        "Cirurgia de ponte de safena.", "Colocação de stent ou marca-passo.", "Outras doenças graves do coração."]],
+      ["🧠 Problemas neurológicos", ["AVC (derrame cerebral).", "Parkinson.", "Alzheimer ou demência.", "Esclerose múltipla.",
+        "Paralisia permanente.", "Perda permanente dos movimentos de alguma parte do corpo."]],
+      ["🎗️ Câncer", ["Câncer de mama.", "Câncer de próstata.", "Câncer de pele maligno.", "Leucemia ou linfoma.",
+        "Qualquer outro tipo de câncer, inclusive já tratado."]],
+      ["👁️ Problemas de visão", ["Cegueira de um dos olhos (visão monocular).", "Cegueira dos dois olhos.",
+        "Glaucoma com perda grave da visão.", "Perda grave da visão causada por diabetes."]],
+      ["🩺 Problemas renais ou no fígado", ["Insuficiência renal grave.", "Hemodiálise.", "Transplante de rim.",
+        "Cirrose hepática.", "Doença grave no fígado."]],
+      ["🦴 Problemas ósseos e na coluna", ["Espondilite anquilosante (doença que causa rigidez na coluna).",
+        "Doença de Paget em estágio avançado."]],
+      ["🏥 Outras condições", ["HIV ou AIDS.", "Tuberculose ativa.", "Hanseníase.",
+        "Doença mental grave com comprometimento do discernimento.", "Doença causada pelo trabalho.",
+        "Contaminação por radiação.", "Outra doença grave."]]
+    ] },
+  { id:"tempo", tipo:"um", t:"Há quanto tempo você recebeu o diagnóstico?", se:temCondicao, o:[
+    "Menos de 1 ano.", "Entre 1 e 3 anos.", "Entre 3 e 5 anos.", "Há mais de 5 anos.", "Não lembro."] },
+  { id:"docs", tipo:"um", t:"Você possui algum documento médico que comprove a doença?", se:temCondicao, o:[
+    "Sim, possuo laudos e exames.", "Sim, possuo apenas exames.", "Não, mas posso solicitar ao médico.", "Não possuo."] },
+  { id:"pedido", tipo:"um", t:"Você já solicitou a isenção do Imposto de Renda?", o:[
+    "Nunca solicitei.", "Já solicitei e foi negada.", "Já solicitei e estou aguardando.",
+    "Já consegui a isenção, mas não recebi os valores anteriores."] },
+  { id:"orientacao", tipo:"um", t:"Deseja receber orientações sobre o seu caso?", o:[
+    "Sim, pelo WhatsApp.", "Não, obrigado."] }
+];
+const SIM_WA = "Sim, pelo WhatsApp.";
+
+function temCondicao(){ const c = A.condicoes || []; return c.length > 0 && !c.includes("Não se aplica") && !c.includes(Q[5].nenhuma); }
+// perguntas 7 e 8 só aparecem se a pessoa marcar alguma condição
+function visiveis(){ return Q.filter(q => !q.se || A.condicoes === undefined || q.se()); }
+const semPonto = s => String(s).replace(/\.$/, "");
+
+/* Mensagem do WhatsApp: nome + respostas */
+function montarMensagem(){
+  const nome = (A.nome || "").trim().replace(/\s+/g, " ").slice(0, 60);
+  const L = [nome ? `Olá! Meu nome é ${nome}.` : "Olá!", "Respondi ao quiz de isenção do Imposto de Renda.", ""];
+  const linha = (rot, v) => { if (v && (!Array.isArray(v) || v.length)) L.push(`• ${rot}: ${Array.isArray(v) ? v.map(semPonto).join("; ") : semPonto(v)}`); };
+  linha("Situação", A.perfil);
+  linha("Recebe por", A.fonte);
+  linha("Valor bruto mensal", A.valor);
+  linha("Desconto de IR", A.desconto);
+  linha("Condições", A.condicoes);
+  if (temCondicao()){ linha("Diagnóstico", A.tempo); linha("Documento médico", A.docs); }
+  linha("Pedido de isenção", A.pedido);
+  L.push("", "Gostaria de receber orientações sobre o meu caso.");
+  return L.join("\n");
+}
+
+/* Estado só na memória desta aba. Nada é gravado ou enviado pela página. */
+let A, history;
+function reset(){ A = {}; history = []; }
+
+const app = document.getElementById("app");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ARROW = `<span class="arrow" aria-hidden="true">→</span>`;
+const WA_ICON = `<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.9-11 10.9z"/><path fill="#fff" d="M22.2 18.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.5-.6-.7-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4 .8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg>`;
+
+function setProgress(id){
+  const p = document.getElementById("progress");
+  const vis = visiveis();
+  const n = vis.findIndex(q => q.id === id) + 1;
+  p.hidden = false;
+  document.getElementById("progress-label").textContent = n ? `Pergunta ${n} de ${vis.length}` : "";
+  document.getElementById("progress-bar").style.width = (n ? Math.round((n - 1) / vis.length * 100) : 100) + "%";
+}
+function go(id, push = true){
+  if (push && app.dataset.screen) history.push(app.dataset.screen);
+  app.dataset.screen = id;
+  if (id === "obrigado") telaObrigado(); else render(Q.find(q => q.id === id));
+  setProgress(id);
+  const h = app.querySelector("h1,h2");
+  if (h){ h.setAttribute("tabindex","-1"); h.focus({preventScroll:true}); }
+  window.scrollTo(0, 0);
+}
+function back(){ const prev = history.pop(); if (prev) go(prev, false); }
+function proxima(id){
+  const vis = visiveis();
+  const i = vis.findIndex(q => q.id === id);
+  return vis[i + 1] ? vis[i + 1].id : null;
+}
+const opt = (tipo, name, v, marcado) =>
+  `<label class="opt"><input type="${tipo}" name="${name}" value="${esc(v)}" ${marcado ? "checked" : ""}><span>${esc(v)}</span></label>`;
+
+function render(q){
+  const primeira = q.id === Q[0].id;
+  const hero = primeira ? `<div class="hero">
+      <h1 class="hero-t">Descubra em 1 minuto se você pode ter direito <span>à isenção do Imposto de Renda</span></h1>
+      <p class="hero-s">Responda algumas perguntas rápidas e descubra se o seu caso merece uma análise.</p>
+    </div>` : "";
+  let corpo = "";
+  const val = A[q.id];
+  if (q.tipo === "texto"){
+    corpo = `<input class="field" id="f-${q.id}" type="text" maxlength="60" autocomplete="given-name" autocapitalize="words" aria-label="${esc(q.t)}" value="${esc(val || "")}">`;
+  } else if (q.tipo === "um"){
+    corpo = `<fieldset class="options"><legend>${esc(q.t)}</legend>${q.o.map(v => opt("radio", q.id, v, val === v)).join("")}</fieldset>`;
+  } else {
+    const sel = val || [];
+    corpo = (q.ajuda ? `<p class="hint">${esc(q.ajuda)}</p>` : "") +
+      q.grupos.map(([g, ops]) => `<fieldset class="options grupo"><legend class="grupo-t">${esc(g)}</legend>${ops.map(v => opt("checkbox", q.id, v, sel.includes(v))).join("")}</fieldset>`).join("") +
+      `<fieldset class="options"><legend>${esc(q.nenhuma)}</legend>${opt("checkbox", q.id, q.nenhuma, sel.includes(q.nenhuma))}</fieldset>`;
+  }
+  const ultima = q.id === "orientacao";
+  app.innerHTML = `${hero}
+    <h2>${esc(q.t)}</h2>
+    ${corpo}
+    <div class="actions" id="acoes"></div>
+    ${primeira ? "" : `<div class="actions"><button type="button" class="back" data-act="back">← Voltar</button></div>`}`;
+  const acoes = app.querySelector("#acoes");
+  const pronto = () => q.tipo === "texto" ? !!(A[q.id] || "").trim() : (Array.isArray(A[q.id]) ? A[q.id].length > 0 : !!A[q.id]);
+  const desenhaAcoes = () => {
+    if (ultima && A.orientacao === SIM_WA){
+      const msg = montarMensagem();
+      acoes.innerHTML = `<a class="btn btn-wa" href="${WA_BASE}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener noreferrer">${WA_ICON} Falar com o escritório pelo WhatsApp</a>`;
+    } else {
+      acoes.innerHTML = `<button type="button" class="btn btn-primary" data-act="next" ${pronto() ? "" : "disabled"}>Continuar ${ARROW}</button>`;
+    }
+  };
+  desenhaAcoes();
+
+  if (q.tipo === "texto"){
+    const inp = app.querySelector(`#f-${q.id}`);
+    inp.addEventListener("input", () => { A[q.id] = inp.value; desenhaAcoes(); });
+    inp.addEventListener("keydown", e => { if (e.key === "Enter" && pronto()) app.querySelector('[data-act="next"]').click(); });
+  } else if (q.tipo === "um"){
+    app.querySelectorAll(`input[name="${q.id}"]`).forEach(i => i.addEventListener("change", () => { A[q.id] = i.value; desenhaAcoes(); }));
+  } else {
+    app.querySelectorAll(`input[name="${q.id}"]`).forEach(i => i.addEventListener("change", () => {
+      const todos = [...app.querySelectorAll(`input[name="${q.id}"]`)];
+      if (i.checked){
+        if (i.value === q.nenhuma) todos.forEach(o => { if (o !== i) o.checked = false; });
+        else todos.forEach(o => { if (o.value === q.nenhuma) o.checked = false; });
+      }
+      A[q.id] = todos.filter(o => o.checked).map(o => o.value);
+      desenhaAcoes();
+    }));
+  }
+}
+
+function telaObrigado(){
+  app.innerHTML = `<h2>Obrigado por responder.</h2>
+    <div class="actions"><button type="button" class="back" data-act="back">← Voltar</button></div>`;
+}
+
+app.addEventListener("click", e => {
+  const b = e.target.closest("[data-act]");
+  if (!b || b.disabled) return;
+  if (b.dataset.act === "back") return back();
+  if (b.dataset.act === "next"){
+    const atual = app.dataset.screen;
+    if (atual === "orientacao") return go("obrigado");
+    const prox = proxima(atual);
+    if (prox) go(prox);
+  }
+});
+
+document.getElementById("restart").addEventListener("click", () => { reset(); app.dataset.screen = ""; go(Q[0].id, false); });
+
+// Identidade do escritório
+function monograma(){
+  if (CONFIG.monograma) return CONFIG.monograma;
+  const pal = CONFIG.escritorio.split(/\s+/).filter(w => w.length > 2 && !/^(advogados|advocacia|associados|sociedade)$/i.test(w));
+  return pal.slice(0, 2).map(w => w[0].toUpperCase()).join("") || "§";
+}
+document.querySelectorAll("[data-mono]").forEach(el => el.textContent = monograma());
+document.getElementById("brand-name").textContent = CONFIG.escritorio;
+document.getElementById("brand-oab").textContent = CONFIG.subtitulo;
+document.getElementById("office-name").textContent = CONFIG.escritorio;
+document.getElementById("office-oab").textContent = CONFIG.oab;
+document.getElementById("privacy-link").href = CONFIG.linkPrivacidade;
+
+reset();
+go(Q[0].id, false);   // abre direto na primeira pergunta (página de destino de anúncio)
+
+/* Esporos de fundo — leves, lentos; estáticos se o aparelho pedir menos movimento */
+(function(){
+  const cv = document.getElementById("spores"), ctx = cv.getContext("2d");
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W, H, dpr, P = [], mx = 0;
+  addEventListener("pointermove", e => { mx = (e.clientX / innerWidth - 0.5); }, {passive:true});
+  const CORES = ["150,195,255", "235,242,255", "255,212,0"];
+  function size(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
+    const n = Math.round(Math.min(90, innerWidth * innerHeight / 14000));
+    P = Array.from({length:n}, () => novo(true));
+  }
+  function novo(qualquer){
+    return { x: Math.random()*W, y: qualquer ? Math.random()*H : H + 10*dpr,
+      r: (0.6 + Math.random()*2.2) * dpr, a: 0.2 + Math.random()*0.55,
+      vy: (0.18 + Math.random()*0.5) * dpr, fase: Math.random()*Math.PI*2,
+      amp: (0.4 + Math.random()*0.9) * dpr, cor: CORES[Math.random() < .82 ? (Math.random()<.5?0:1) : 2],
+      pisca: 0.004 + Math.random()*0.01 };
+  }
+  function desenha(t){
+    ctx.clearRect(0,0,W,H);
+    for (const p of P){
+      if (!calm){
+        p.y -= p.vy; p.x += Math.sin(t*0.0007 + p.fase) * p.amp * 0.5 + mx * p.r * 0.02;
+        if (p.y < -10*dpr) Object.assign(p, novo(false));
+      }
+      const alfa = p.a * (0.55 + 0.45*Math.sin(t*p.pisca*0.35 + p.fase));
+      const g = ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);
+      g.addColorStop(0, `rgba(${p.cor},${alfa})`);
+      g.addColorStop(.35, `rgba(${p.cor},${alfa*0.35})`);
+      g.addColorStop(1, `rgba(${p.cor},0)`);
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x,p.y,p.r*4,0,Math.PI*2); ctx.fill();
+    }
+  }
+  function loop(t){ if (!document.hidden) desenha(t); requestAnimationFrame(loop); }
+  addEventListener("resize", () => { size(); if (calm) desenha(0); });
+  size();
+  if (calm) desenha(0); else requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
