@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dhnascimentoir.com.br/sitemap.xml
